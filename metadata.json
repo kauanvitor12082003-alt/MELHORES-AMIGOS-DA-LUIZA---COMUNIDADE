@@ -1,0 +1,6 @@
+{
+  "name": "Melhores Amigos da Luiza",
+  "description": "Landing page premium e exclusiva para a comunidade Melhores Amigos da Luiza.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
